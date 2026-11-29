@@ -31,25 +31,6 @@ first recording: Les Baxter Chorus and Orchestra with Will Holt, 1956 (Capitol; 
 | Various artists                                | Nina Revisited: A Tribute to Nina Simone    | 2015                       | per your note, Gregory Porter sings this song; the album title and year are from my memory, verify                   | Keep: Tribute album with several readings                    | Buy: CD  |          |
 | Vika and Linda                                 | Sunday (The Gospel According to Iso)        | 2020                       | per Wikipedia                                                                                                        | Listen first: Recent gospel reading                          |          |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1954 · The Sensational Nightingales, *On the Judgement Day (Peacock 1743, single)* (not owned yet)
-2. 1956 · Les Baxter Chorus and Orchestra with Will Holt, *Sinner Man (Capitol single)* (not owned yet)
-3. 1957 · The Swan Silvertones, *Sinner Man (Vee-Jay single)* (not owned yet)
-4. 1958 · Guy Carawan, *Songs with Guy Carawan* (not owned yet)
-5. 1959 · The Weavers, *Reunion at Carnegie Hall, Part 2* (not owned yet)
-6. 1962 · Nina Simone, *Nina at the Village Gate* (not owned yet)
-7. 1965 · Nina Simone, *Pastel Blues* (owned; B3)
-8. 1977 · Peter Tosh, *Equal Rights* (not owned yet)
-9. 1996 · Extra Fancy, *Sinnerman* (not owned yet)
-10. 2002 · 16 Horsepower, *Folklore* (not owned yet)
-11. 2002 · Talib Kweli, *Quality* (not owned yet)
-12. 2005 · Sinéad O'Connor, *Throw Down Your Arms* (not owned yet)
-13. 2015 · Various artists (Gregory Porter), *Nina Revisited: A Tribute to Nina Simone* (not owned yet)
-14. 2020 · Vika and Linda, *Sunday (The Gospel According to Iso)* (not owned yet)
-
 ## Notes
 
 Research note: every target comes from the Wikipedia article "Sinner Man", and I have not checked a second source. Nina Simone's 1965 recording is the best-known version. The song descends from African American spirituals; the lyrics resemble "On the Judgement Day" and "No Hiding Place Down Here" (Old South Quartette, 1928). The Wailers also recorded the song at Studio One in 1966, with Peter Tosh and Bunny Wailer on lead vocals. I did not find an album for that recording, so it is not a target yet. Pete Seeger performed the song at Mandel Hall in 1957, but no release is identified. Simone's version has been sampled and quoted by Kanye West, Timbaland, Felix da Housecat, Abd al-Malik, Hozier with Mavis Staples ("Nina Cried Power"), and Celeste. The Talib Kweli target is the only sample on this page. The Goose version exists only as live performances.

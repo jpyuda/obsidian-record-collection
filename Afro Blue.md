@@ -23,23 +23,3 @@ first recording: Cal Tjader Sextet (with Mongo Santamaría), 1959-04-20
 | Dianne Reeves       | I Remember                      | 1990-09-10             | track 1; Mad Hatter Studios, Los Angeles                                                                                               | Defer                             |                                                                                                                      |
 | Dee Dee Bridgewater | Red Earth: A Malian Journey     | 2006-08-24/2006-11-07  | track 1; recorded at Studio Bogolan, Bamako, Mali (August 24 to 27 and November 1 to 7, 2006); DDB Records/EmArcy, released 2007-04-17 | Buy: CD                           | Combines jazz with Malian griot tradition; also contains Long Time Ago (Footprints with lyrics) and Compared to What |
 | Melanie De Biasio   | Lilies                          | 2017                   | track 7 (B2 on the LP)                                                                                                                 | Buy: CD                           |                                                                                                                      |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1959 · Abbey Lincoln, *Abbey Is Blue* (owned)
-2. 1959-04-20 · Cal Tjader Sextet, *Cal Tjader's Concert by the Sea* (not owned yet)
-3. 1960 · Oscar Brown Jr., *Sin & Soul* (owned; purchased 2026-11-15)
-4. 1963-10-08 · John Coltrane, *1963: New Directions* (owned)
-5. 1963-11-02 · John Coltrane, *Afro Blue Impressions* (not owned yet)
-6. 1969-02-24/26 · Roberta Flack, *First Take (50th Anniversary Deluxe Edition)* (not owned yet)
-7. 1973-04-06; 1973-04-09 · McCoy Tyner, *Song of the New World* (not owned yet)
-8. 1974-03-10/1974-03-14 · Dee Dee Bridgewater, *Afro Blue* (owned; purchased 2026-11-15)
-9. 1990-09-10 · Dianne Reeves, *I Remember* (not owned yet)
-10. 1999-02-13/2000-04-12 · Derek Trucks Band, *Soul Serenade* (not owned yet)
-11. 2002-08; 2002-12 · Lizz Wright, *Salt* (not owned yet)
-12. 2006-08-24/2006-11-07 · Dee Dee Bridgewater, *Red Earth: A Malian Journey* (not owned yet)
-13. 2012 · Robert Glasper Experiment, *Black Radio* (owned)
-14. 2017 · Melanie De Biasio, *Lilies* (not owned yet)
-

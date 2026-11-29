@@ -28,26 +28,3 @@ first recording: Barney Bigard and His Jazzopators, 1936
 | Art Pepper                        | Friday Night at the Village Vanguard    | 1977-07-29                | live at the Village Vanguard, New York        | Buy: LP  | May opportunistically pick up Japanese box set "Live at the Village Vanguard" if I see it |
 | Medeski, Martin, and Wood         | Notes from the Underground              | 1991-12-15/16; 1992-01-23 | New York; Hoboken                             | Buy: CD  |                                                                                           |
 | Gonzalo Rubalcaba                 | Inner Voyage                            | 1998-11-23/25             | New York                                      | Buy: CD  |                                                                                           |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1936-12-19 · Barney Bigard and His Jazzopators, *The Duke's Men: Small Groups (Columbia)* (not owned yet)
-2. 1937-05-14 · Duke Ellington, *The Ellington Era Volume One: 1927-1940* (owned; Gioia pick)
-3. 1940-04/1940-07 · Art Tatum, *California Melodies* (not owned yet)
-4. 1951-10-25 · Dizzy Gillespie, *Dee Gee Days (Savoy)* (not owned yet)
-5. 1954-06-03 · Dizzy Gillespie, *Afro* (owned)
-6. 1955-07-27 · Thelonious Monk, *The Riverside Trios* (owned; Gioia pick)
-7. 1956-09-14 · Nat King Cole, *After Midnight* (not owned yet)
-8. 1962-09-17 · Duke Ellington / Charles Mingus / Max Roach, *Money Jungle* (owned)
-9. 1962-10-23 · Art Blakey, *Caravan* (owned; Gioia pick)
-10. 1969-11-08 · Duke Ellington, *Live at the Berlin Jazz Festival 1969-1973* (owned)
-11. 1974-11-28/29 · Oscar Peterson / Dizzy Gillespie, *Oscar Peterson & Dizzy Gillespie* (owned; Gioia pick)
-12. 1975-02-04/05 · Kenny Burrell, *Ellington Is Forever* (owned)
-13. 1977-07-29 · Art Pepper, *Friday Night at the Village Vanguard* (not owned yet)
-14. 1984-08 · Dirty Dozen Brass Band, *My Feet Can't Fail Me Now* (owned)
-15. 1986-05-29/30; 1986-09-24/25 · Wynton Marsalis, *Marsalis Standard Time, Vol. 1* (owned; Gioia pick)
-16. 1991-12-15/16; 1992-01-23 · Medeski, Martin, and Wood, *Notes from the Underground* (not owned yet)
-17. 1998-11-23/25 · Gonzalo Rubalcaba, *Inner Voyage* (not owned yet)
-

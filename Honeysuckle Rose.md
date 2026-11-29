@@ -35,34 +35,6 @@ first recording: McKinney's Cotton Pickers, 1930
 | Mary Lou Williams             | Solo Recital                                                     | 1978-07-16     | live at the Montreux Jazz Festival, Montreux, Switzerland            | Keep: Montreux 1978; Honeysuckle Rose                                             | Buy: LP  |          |
 | Uri Caine                     | Blue Wail                                                        | 1997-12-01/02  | two takes, "Honeysuckle Rose #1" and "Honeysuckle Rose #2"; New York | Listen first: Contains two takes of the song; check whether they differ           | Buy: CD  |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1932-12-09 · Fletcher Henderson, *A Study in Frustration (The Fletcher Henderson Story)* (owned; Gioia pick)
-2. 1935-01-25 · Red Norvo, *1933-1936 (Classics)* (not owned yet)
-3. 1935-12-06 · Mildred Bailey, *The Rockin' Chair Lady (ASV/Living Era) _or_ 1932-1936 (Classics) _or_ Mrs. Swing (Proper)* (not owned yet)
-4. 1937-01-21 · Count Basie, *The Complete Decca Recordings* (owned; Gioia pick)
-5. 1937-04-09 · Fats Waller, *Handful of Keys* (owned; Gioia pick)
-6. 1937-04-28 · Coleman Hawkins, *In Europe 1934-1939 (Jazz Up)* (not owned yet)
-7. 1938-01-16 · Benny Goodman, *Live at Carnegie Hall* (owned)
-8. 1938-01-16 · Lester Young, *The Quintessence* (owned)
-9. 1938-01-31 · Django Reinhardt, *The Classic Early Recordings in Chronological Order* (owned)
-10. circa 1939 · Charlie Parker, *The Complete "Birth of the Bebop" (Stash)* (not owned yet)
-11. 1939-11-22 · Charlie Christian, *Solo Flight - The Genius of Charlie Christian* (owned)
-12. 1940-11-07 · Duke Ellington, *At Fargo 1940 Live* (owned)
-13. 1940-11-30 · Jay McShann, *A Studio Chronicle 1940-1948 (JSP as Charlier Parker) _or_ First Recordings (Onyx as Charlie Parker)* (not owned yet)
-14. 1944-10-26 · Oscar Alemán, *Swing Guitar Masterpieces 1938-1957* (owned)
-15. 1949-01/1949-02 · Django Reinhardt, *Djangology 49* (owned)
-16. 1955-11/1955-12; 1956-01 · Earl Hines, *Another Monday Date* (owned)
-17. 1956-04-03 · Thelonious Monk, *The Riverside Trios* (owned; Gioia pick)
-18. 1959-03-12 · Bill Evans and Bob Brookmeyer, *The Ivory Hunters* (not owned yet)
-19. 1961-11-13/15 · Benny Carter and His Orchestra, *Further Definitions* (owned)
-20. 1969-06-23 · Stéphane Grappelli / Barney Kessel, *I Remember Django* (owned)
-21. 1978-07-16 · Mary Lou Williams, *Solo Recital* (not owned yet)
-22. 1993-03-06; 1994-03-19; 1995-04-07 · Warner Williams / Jay Summerour, *Blues Highway: Live* (owned)
-23. 1997-12-01/02 · Uri Caine, *Blue Wail* (not owned yet)
-
 ## Contrafacts
 
 A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference, with one row for each recording you own. They are not targets, and the shopping list ignores them.

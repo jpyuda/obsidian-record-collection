@@ -23,20 +23,3 @@ first recording: Art Blakey and the Jazz Messengers, 1958-10-30
 | Richard "Groove" Holmes          | On Basie's Bandstand       | 1966                  | live; released 2003 (Prestige); recording year per Wikipedia; exact date to be added      | Listen first: Live organ trio; Moanin'            | Buy: CD  |          |
 | Art Blakey & The Jazz Messengers | Buhaina                    | 1973-03-26/1973-03-29 | Jon Hendricks sings the vocalese version; Fantasy Studios, Berkeley, California; Prestige | Listen first: Vocalese Moanin' with Jon Hendricks | Defer    |          |
 | Monty Alexander                  | Monty Meets Sly and Robbie |                       | released 2000 (Telarc); recording date to be added                                        | Skip: Reggae-flavored Moanin'; low priority       | Defer    |          |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1958-10-30 · Art Blakey & The Jazz Messengers, *Moanin'* (owned)
-2. 1958-11-29 · Art Blakey & The Jazz Messengers, *Live in Scheveningen 1958* (owned)
-3. 1959 · Lambert, Hendricks & Ross, *The Best Of Lambert, Hendricks & Ross* (owned)
-4. 1959-02-09 · Quincy Jones, *The Birth of a Band* (owned)
-5. 1960-01 · Bobby Timmons, *This Here Is Bobby Timmons* (not owned yet)
-6. 1960-12-26 · Ray Charles, *Genius + Soul = Jazz* (owned; purchased 2026-11-15)
-7. 1961-01-14 · Art Blakey & The Jazz Messengers, *First Flight to Tokyo: The Lost 1961 Recordings* (owned)
-8. 1962-10-20 · T-Bone Walker, *The Original American Folk Blues Festival (Live in Paris 1962 • Bremen 1963)* (owned)
-9. 1966 · Richard "Groove" Holmes, *On Basie's Bandstand* (not owned yet)
-10. 1973-03-26/1973-03-29 · Art Blakey & The Jazz Messengers, *Buhaina* (not owned yet)
-11. 1984-05-28 · Emily Remler, *Cookin' at the Queens: Live in Las Vegas 1984 & 1988* (owned)
-

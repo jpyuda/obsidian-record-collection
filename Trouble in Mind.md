@@ -27,21 +27,3 @@ first recording: Thelma La Vizzo with Richard M. Jones, 1924-05-15
 | Dinah Washington                                                | Trouble in Mind (single)           | 1952           | you own *Dinah Jams*, which is a different album         | Track only: 1952 single side                                    |          |          |
 | Big Bill Broonzy                                                | Trouble in Mind                    | 1956/1957      | released 2000                                            | Keep: The album carries the song's title                        |          |          |
 | Nina Simone                                                     | Nina Simone at Newport             | 1960           | live; the *Pastel Blues* version is a separate recording | Keep: Live 1960; a different recording from your *Pastel Blues* |          |          |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1924-05-15 · Thelma La Vizzo with Richard M. Jones, *Trouble in Mind (Paramount single)* (not owned yet)
-2. 1926 · Bertha "Chippie" Hill with Richard M. Jones and Louis Armstrong, *Trouble in Mind (OKeh single)* (not owned yet)
-3. 1952 · Dinah Washington, *Trouble in Mind (single)* (not owned yet)
-4. 1956/1957 · Big Bill Broonzy, *Trouble in Mind* (not owned yet)
-5. 1960 · Nina Simone, *Nina Simone at Newport* (not owned yet)
-6. 1964 · Otis Spann, *Portrait in Blues Vol. 3* (owned; A6)
-7. 1965 · Nina Simone, *Pastel Blues* (owned; A4)
-8. date to be added · Little Brother Montgomery, *Chicago: The Living Legends* (owned; B3)
-9. date to be added · Yusef Lateef, *Jazz 'Round the World* (owned; B1)
-10. date to be added · Roscoe Holcomb, *Classic Old-time Music (From Smithsonian Folkways Recordings)* (owned; track 11)
-11. date to be added · Jimmy Witherspoon, *The 'Spoon Concerts* (owned; B4)
-12. date to be added · Big Joe Turner, *Rhythm & Blues Years* (owned; C2)
-

@@ -25,20 +25,6 @@ first recording: Dorothy Maynor with an unaccompanied male choir, 1941-11-14 (pe
 | Bob Marley & The Wailers                    | The Best of the Wailers                               | 1970           | Peter Tosh sings lead; recorded 1970 and released 1971 per Wikipedia                           | Defer    |          |
 | The Blind Boys of Alabama (feat. Tom Waits) | Go Tell It on the Mountain                            |                |                                                                                                | Defer    |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1950-11 · Mahalia Jackson, *Go Tell It on the Mountain (single)* (not owned yet)
-2. 1960 · Odetta, *Album to be added* (not owned yet)
-3. 1961-09 · Brook Benton, *Album to be added* (not owned yet)
-4. 1962-11 · The Staple Singers, *Album to be added* (not owned yet)
-5. 1962-11-24 · Mahalia Jackson, *Album to be added* (not owned yet)
-6. 1970 · Bob Marley & The Wailers, *The Best of the Wailers* (not owned yet)
-7. 1970-11-23 · Smokey Robinson & The Miracles, *Album to be added* (not owned yet)
-8. 2009-10 · Wynton Marsalis, *Album to be added* (not owned yet)
-9. date to be added · Barbara Dane and The Chambers Brothers, *Barbara Dane and The Chambers Brothers* (owned; B4)
-
 ## Notes
 
 Research note: the Wikipedia article lists few African American recordings, so the targets come mostly from SecondHandSongs. Several album titles and labels are still to be added. You own one version so far, Barbara Dane and The Chambers Brothers. That album also holds "You've Got to Reap What You Sow", a freedom-song candidate. Tell me about other versions you own, and I will check the tracklists. The song is the title of James Baldwin's first novel.

@@ -31,29 +31,6 @@ first recording:
 | Keith Jarrett (with Jack DeJohnette and Gary Peacock) | Still Live                    | 1986-07-13            | live, Germany                                         | Keep: Standards Trio; My Funny Valentine                    |          |          |
 | Roy Hargrove                                          | Emergence                     | 2008-06-16/2008-06-17 | Hollywood                                             | Listen first: Big-band setting for My Funny Valentine       |          |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1953-05-20 · Gerry Mulligan Quartet (with Chet Baker), *The Complete Pacific Jazz and Capitol Recordings of the Original Gerry Mulligan Quartet and Tentette with Chet Baker* (owned; Gioia pick)
-2. 1953-11-05/1953-11-06 · Frank Sinatra, *Songs for Young Lovers* (not owned yet)
-3. 1954-02-15 · Chet Baker, *Chet Baker Sings* (owned; B4 (2:14); Gioia pick)
-4. 1954-03-30 · Ben Webster, *Sophisticated Lady* (not owned yet)
-5. 1954-06 · Artie Shaw and His Gramercy Five, *Vol. 3* (not owned yet)
-6. 1956-10-26 · Miles Davis Quintet, *Cookin' with the Miles Davis Quintet* (owned; track 1 (5:59); Gioia pick)
-7. 1958 · Gerry Mulligan Quartet, *What Is There To Say?* (owned; B2)
-8. 1958-09-09 · Miles Davis (with Bill Evans), *Jazz at the Plaza* (not owned yet)
-9. 1962 · Bill Evans / Jim Hall, *Undercurrent* (owned; A1)
-10. 1964-02-12 · Miles Davis, *My Funny Valentine* (not owned yet)
-11. 1964-11-07 · Erroll Garner, *Nightconcert* (owned; B3 (8:19))
-12. 1965-12-22/1965-12-23 · Miles Davis, *The Complete Live at the Plugged Nickel 1965* (owned)
-13. 1969 · Sarah Vaughan, *Live at the Berlin Philharmonie 1969* (owned; B8 (6:00))
-14. 1973 · Sarah Vaughan, *"Live" in Japan* (owned; B5 (5:32))
-15. 1973 · Sarah Vaughan, *The Smithsonian Collection of Classic Jazz* (owned; disc 4, track 5 (5:48))
-16. 1978-10-25/1978-10-26 · Herbie Hancock, *The Piano* (not owned yet)
-17. 1986-07-13 · Keith Jarrett (with Jack DeJohnette and Gary Peacock), *Still Live* (not owned yet)
-18. 2008-06-16/2008-06-17 · Roy Hargrove, *Emergence* (not owned yet)
-
 ## Notes
 
 - Personal favorite ballad.

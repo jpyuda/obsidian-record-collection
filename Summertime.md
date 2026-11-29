@@ -38,37 +38,6 @@ first recording: Abbie Mitchell, 1935-07-19
 | Joshua Redman   | Timeless Tales (for Changing Times)               | circa 1998     | with Brad Mehldau; New York                                                          | Listen first: Summertime with Brad Mehldau                    |          |          |
 | Greg Osby       | St. Louis Shoes                                   | 2003-01-22/23  | with Nicholas Payton; Brooklyn                                                       | Listen first: Two targets; album with Nicholas Payton         |          |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1936-07-10 · Billie Holiday, *Lady Day: The Master Takes and Singles (Columbia)* (not owned yet)
-2. 1939-06-08 · Sidney Bechet, *An Introduction to Sidney Bechet* (owned; Gioia pick)
-3. 1945-04-17 · Artie Shaw, *Self Portrait* (not owned yet)
-4. 1949-11-30 · Charlie Parker, *The Mercury & Clef 10-Inch LP Collection* (owned)
-5. 1954-08-15 · Dinah Washington, *Dinah Jams* (owned)
-6. 1956 · Mahalia Jackson, *Bless This House* (not owned yet)
-7. 1957-08-18 · Louis Armstrong and Ella Fitzgerald, *Porgy and Bess* (owned; track 2; Gioia pick)
-8. 1958-08-18 · Miles Davis, *Porgy and Bess* (owned; Gioia pick)
-9. 1958-08-18 · Miles Davis, *The Smithsonian Collection of Classic Jazz* (owned; Gioia pick)
-10. 1959 · Lambert, Hendricks & Ross, *The Best of Lambert, Hendricks & Ross* (owned)
-11. 1959-09-22 · Shelly Manne & His Men, *At the Black Hawk Vol. 1* (owned)
-12. 1960-02-13 · Ella Fitzgerald, *Mack the Knife: Ella in Berlin* (owned)
-13. 1960-10-24 · John Coltrane, *My Favorite Things* (owned; Gioia pick)
-14. 1961-03-01 · Duke Ellington, *Piano in the Foreground* (not owned yet)
-15. 1962-05-17 · Bill Evans, *How My Heart Sings* (not owned yet)
-16. 1963-07-15/18 · Sonny Rollins, *Vol 1: The Bridge / Vol 2: With Coleman Hawkins, Sonny Meets Hawk!* (owned)
-17. 1963-07-16 · Art Blakey, *A Jazz Message* (not owned yet)
-18. 1966 · Booker T & the MG's, *The Best of Booker T. & the MGs* (owned)
-19. 1967-01-25 · Ella Fitzgerald, *Live in East Berlin 1967* (owned)
-20. 1967-04-10 · Freddie Hubbard, *On Fire (Live from the Blue Morocco)* (owned)
-21. 1968-3/4/5 · Big Brother & the Holding Company, *Cheap Thrills* (owned)
-22. 1968-06-23 · Janis Joplin, *In Concert* (owned)
-23. 1974-11-25 · The Modern Jazz Quartet, *The Last Concert* (owned)
-24. circa 1998 · Joshua Redman, *Timeless Tales (for Changing Times)* (not owned yet)
-25. 2003-01-22/23 · Greg Osby, *St. Louis Shoes* (not owned yet)
-26. 2020-12 · The Kahil El'Zabar Quartet, *A Time for Healing* (owned)
-
 ## Sometimes I Feel Like a Motherless Child
 
 The spiritual is often considered the source for "Summertime." It now has its own page: [[Sometimes I Feel Like a Motherless Child]].

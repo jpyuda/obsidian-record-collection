@@ -32,30 +32,6 @@ first recording: Ben Bernie and His Hotel Roosevelt Orchestra, 1925-03-19
 | Oscar Peterson                                           | Live at the Blue Note                                          | 1990-03-16            | live at the Blue Note, New York                          | Track only: One track from a multi-disc live set                                  |          |          |
 | Denny Zeitlin                                            | Slickrock                                                      | 2003-08-23/2003-08-24 | Brooklyn                                                 | Listen first: Radical reharmonization that Gioia praises                          |          |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1925-03-19 · Ben Bernie and His Hotel Roosevelt Orchestra, *Ben Bernie & His Orchestra: 1923-1929* (not owned yet)
-2. 1925-05-13 · Ethel Waters, *An Introduction to Ethel Waters: Her Best Recordings 1921-1940* (not owned yet)
-3. 1931-07-09 · Cab Calloway, *This Is Hep (Proper)* (not owned yet)
-4. 1932-04-23 · Bing Crosby (with the Isham Jones Orchestra), *It's Easy to Remember (Proper)* (not owned yet)
-5. 1937-04-28 · Coleman Hawkins (with Benny Carter and Django Reinhardt), *In Europe 1934-1939 (Jazz Up)* (not owned yet)
-6. 1938-01-31 · Django Reinhardt (with the Quintette du Hot Club de France), *The Classic Early Recordings in Chronological Order* (owned; Gioia pick)
-7. 1938-10-12 · Benny Goodman, *The Complete RCA Victor Small Group Recordings* (owned; disc 3, track 10 (3:04))
-8. 1941-09-16 · Art Tatum, *God Is in the House* (not owned yet)
-9. 1941-11-21 · Oscar Alemán, *Swing Guitar Masterpieces 1938-1957* (owned; disc 1, track 9 (3:11))
-10. 1943-02-15 · Charlie Parker and Dizzy Gillespie, *The Complete "Birth of the Bebop"* (not owned yet)
-11. 1946-08-23 · Benny Carter, *The Music Master* (owned; disc 4, track 5)
-12. circa 1950 · Red Norvo (with Charles Mingus and Tal Farlow), *The Norvo-Mingus-Farlow Trio, Vol. 2* (not owned yet)
-13. 1950-02 · Bud Powell, *Tempus Fugue-It (Proper)* (not owned yet)
-14. 1958-07-07 · Anita O'Day, *Jazz on a Summer's Day* (not owned yet)
-15. 1967-01-23/24 · Sarah Vaughan, *Sassy Swings Again* (owned; A1 (1:50))
-16. 1974-06-22 · Norman Blake and others, *Norman Blake / Tut Taylor / Sam Bush / Butch Robins / Vassar Clements / David Holland / Jethro Burns* (owned; A1 (2:53))
-17. 1979-09-20 · Stéphane Grappelli and David Grisman, *Live* (owned; A4 (5:12))
-18. 1990-03-16 · Oscar Peterson, *Live at the Blue Note* (not owned yet)
-19. 2003-08-23/2003-08-24 · Denny Zeitlin, *Slickrock* (not owned yet)
-
 ## Contrafacts
 
 A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference, with one row for each recording you own. They are not targets, and the shopping list ignores them.

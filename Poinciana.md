@@ -27,25 +27,3 @@ first recording:
 | McCoy Tyner                         | McCoy Tyner and the Latin All-Stars | 1998-07-29/1998-07-30 | Gioia version; New York                                                             | Keep: Two targets: Blue Bossa and Poinciana                   |          |          |
 | Keith Jarrett (Standards Trio)      | Whisper Not                         | 1999-07-05            | Gioia version; live at the Palais des Congrès, Paris                                | Listen first: Standards Trio live in Paris; Poinciana         |          |          |
 | Ahmad Jamal                         | Ballades                            | 2016                  |                                                                                     | Listen first: 2016 Poinciana; you chose it earlier            | Buy: CD  |          |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1943-10-25 · Benny Carter, *The Music Master* (owned; disc 3, track 12; Gioia pick)
-2. 1951-10-25 · Ahmad Jamal, *The Piano Scene of Ahmad Jamal* (owned)
-3. 1953-05-20 · Gerry Mulligan Quartet, Gerry Mulligan Tentette, Chet Baker, *The Complete Pacific Jazz and Capitol Recordings of the Original Gerry Mulligan Quartet and Tentette with Chet Baker* (owned)
-4. 1956-01-20 · Lennie Niehaus (with Hampton Hawes), *The Quintets* (not owned yet)
-5. 1958-01-16 · Ahmad Jamal Trio, *Ahmad Jamal at the Pershing* (owned; Gioia pick)
-6. 1959-09-22 · Shelly Manne & His Men, *At the Black Hawk Vol. 1* (owned; Gioia pick)
-7. 1961-01-06 · Booker Ervin, *That's It!* (not owned yet)
-8. 1966-09-22 · Ahmad Jamal, *Emerald City Nights (Live at the Penthouse 1965-1966)* (owned; disc 2, side D, track 2 (8:44))
-9. 1968 · Ahmad Jamal, *At the Top: Poinciana Revisited* (not owned yet)
-10. 1971-06-17 · Ahmad Jamal, *Freeflight* (owned)
-11. 1972-07-14 · Sonny Rollins (with George Cables), *Sonny Rollins' Next Album* (not owned yet)
-12. 1976-08-13 · Ahmad Jamal, *Live at Oil Can Harry's* (not owned yet)
-13. 1985-08 · Ahmad Jamal, *Digital Works* (owned; Gioia pick)
-14. 1998-07-29/1998-07-30 · McCoy Tyner, *McCoy Tyner and the Latin All-Stars* (not owned yet)
-15. 1999-07-05 · Keith Jarrett (Standards Trio), *Whisper Not* (not owned yet)
-16. 2016 · Ahmad Jamal, *Ballades* (not owned yet)
-

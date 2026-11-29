@@ -25,21 +25,6 @@ first recording: Roosevelt Sykes ("the Honey Dripper"), 1937 (Decca 7324)
 | Creedence Clearwater Revival | Green River                                                | 1969           | rock reading                                                                                           | Listen first: Rock reading                                |          |          |
 | James Brown                  | Album to be added                                          | 1983           | B-side of "Bring It On...Bring It On"; subtitled "To Be With the One That You Love"; album to be added | Skip: Obscure B-side; low fit                             |          |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Entries with no date come last.
-
-1. 1937 · Roosevelt Sykes, *Night Time Is the Right Time (Decca 7324, single)* (not owned yet)
-2. 1938 · Big Bill Broonzy, *Night Time Is the Right Time No. 2 (Vocalion 4149, single)* (not owned yet)
-3. 1957 · Nappy Brown, *The Right Time (Savoy 1525, single)* (not owned yet)
-4. 1958-07-05 · Ray Charles, *Ray Charles at Newport* (owned)
-5. 1958-10-28 · Ray Charles, *The Genius Sings the Blues* (not owned yet)
-6. 1962 or 1963 · John Lee Hooker (per your note), *The Original American Folk Blues Festival (Live in Paris 1962 • Bremen 1963)* (owned)
-7. 1964 · The Animals, *The Animals* (not owned yet)
-8. 1969 · Creedence Clearwater Revival, *Green River* (not owned yet)
-9. 1983 · James Brown, *Album to be added* (not owned yet)
-10. date to be added · Clifton Chenier, *King of Louisiana Blues & Zydeco* (owned)
-
 ## Notes
 
 Research note: Wikipedia's article is the only source. Your holdings cover four idioms: Charles's live R&B, Chenier's zydeco, Hooker's blues, and the Newport crowd. Wikipedia's article does not mention Chenier or Hooker. It names Rufus and Carla as the inspiration for a popular version, with no details.

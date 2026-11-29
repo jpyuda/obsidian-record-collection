@@ -40,39 +40,3 @@ first recording:
 | Joe Lovano                      | From the Soul                                     | 1991-12-28            | with Michel Petrucciani; New York                            | Buy: CD  |                                                                                                                            |
 | Jason Moran                     | The Bandwagon                                     | 2002-11-29/2002-11-30 | New York                                                     | Buy: CD  |                                                                                                                            |
 | Keith Jarrett and Charlie Haden | Jasmine                                           | 2007-03               | Oxford, New Jersey                                           | Defer    |                                                                                                                            |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1930-10-09 · Louis Armstrong, *Vol. 2 New York - Chicago 1923-1946* (owned; disc 2, track 9; Gioia pick)
-2. 1935-07-13 · Benny Goodman Trio, *The Complete RCA Victor Small Group Recordings* (owned; disc 1, tracks 3 and 4 (takes 1 and 2); Gioia pick)
-3. 1935-07-13 · Benny Goodman Trio, *The Smithsonian Collection of Classic Jazz* (owned; disc 2, track 7; Gioia pick)
-4. 1937-04-22 · Django Reinhardt, *The Classic Early Recordings in Chronological Order* (owned; disc 5, track 9)
-5. 1938-01-16 · Benny Goodman, *Live at Carnegie Hall* (owned)
-6. 1939-10-11 · Coleman Hawkins, *The Body and Soul of the Saxophone* (owned; track 1; Gioia pick)
-7. 1939-10-11 · Coleman Hawkins, *The Smithsonian Collection of Classic Jazz* (owned; disc 2, track 8; Gioia pick)
-8. 1940-02-29 · Billie Holiday, *Lady Day: The Master Takes and Singles (Columbia)* (not owned yet)
-9. 1941-07-26 · Art Tatum, *God Is in the House* (not owned yet)
-10. 1942-07-15 · Lester Young, *The Lester Young Story* (owned; disc 2, track 17)
-11. 1943-02-28 · Charlie Parker, *The Complete "Birth of the Bebop" (Stash)* (not owned yet)
-12. 1945-06 · Duke Ellington, *Indiana Live Session - June 1945* (owned)
-13. 1947-06-23 · Red Norvo and Stan Getz, *The Smithsonian Collection of Classic Jazz* (owned; disc 4, track 3)
-14. 1947-11-30 · Louis Armstrong and His All-Stars, *Satchmo at Symphony Hall* (owned)
-15. 1956 · Art Tatum, *The Art Tatum Discoveries* (owned)
-16. 1960-10-24 · John Coltrane, *Coltrane's Sound* (not owned yet)
-17. 1960-11-11 · Charles Mingus, *Incarnations* (owned)
-18. 1960-11-11 · Charles Mingus, *Reincarnations* (owned)
-19. 1960-12-11 · Gerry Mulligan and the Concert Jazz Band, *At the Village Vanguard* (owned)
-20. 1961-04-21 · Thelonious Monk, *Monk in Italy* (not owned yet)
-21. 1961-11-13/15 · Benny Carter and His Orchestra, *Further Definitions* (owned)
-22. 1962-12-27 · Freddie Hubbard, *Here to Stay* (not owned yet)
-23. 1975-08-05 · Sarah Vaughan, *Live at Laren Jazz Festival 1975* (owned)
-24. 1981 · Pharoah Sanders, *The Complete Pharoah Sanders Theresa Recordings* (owned; disc 5, track 2 (from Shukuru))
-25. 1983-09-25/1983-09-30 · David Murray, *Morning Song* (not owned yet)
-26. 1991-12-28 · Joe Lovano, *From the Soul* (not owned yet)
-27. 1992-05-27 · Joshua Redman, *Joshua Redman* (owned; track 6)
-28. 2002-11-29/2002-11-30 · Jason Moran, *The Bandwagon* (not owned yet)
-29. 2007-03 · Keith Jarrett and Charlie Haden, *Jasmine* (not owned yet)
-30. date to be added · Oscar Peterson, *Exclusively for My Friends* (owned; A3)
-

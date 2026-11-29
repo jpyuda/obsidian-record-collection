@@ -19,17 +19,3 @@ first recording: Joe Henderson (with Kenny Dorham), 1963-06-03
 | Dexter Gordon (with Barry Harris)     | Biting the Apple                    | 1979-11-09            | Gioia version; New York                                             | Buy: LP  |                                  |
 | Art Farmer (with Harold Land)         | Live at Stanford Jazz Workshop      | 1996-08-05            | Gioia version; live at Dinkelspiel Auditorium, Stanford, California | Buy: CD  |                                  |
 | McCoy Tyner                           | McCoy Tyner and the Latin All-Stars | 1998-07-29/1998-07-30 | Gioia version; New York                                             | Buy: CD  | Also has Poinciana and Afro Blue |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1963-06-03 · Joe Henderson (with Kenny Dorham), *Page One* (owned; Gioia pick)
-2. 1967 · Kenny Dorham, *Blue Bossa in the Bronx (Live from the Blue Morocco)* (owned; disc 1, side A (13:28))
-3. 1973-01-02 · Eddie Daniels (with Bucky Pizzarelli), *A Flower for All Seasons* (not owned yet)
-4. 1975-08-25 · Milt Jackson, Joe Pass, and Ray Brown, *The Big Three* (not owned yet)
-5. 1978-09-02 · Art Pepper, *Among Friends* (not owned yet)
-6. 1979-11-09 · Dexter Gordon (with Barry Harris), *Biting the Apple* (not owned yet)
-7. 1996-08-05 · Art Farmer (with Harold Land), *Live at Stanford Jazz Workshop* (not owned yet)
-8. 1998-07-29/1998-07-30 · McCoy Tyner, *McCoy Tyner and the Latin All-Stars* (not owned yet)
-

@@ -23,21 +23,3 @@ first recording: Charles Mingus, 1959-05-12
 | Gil Evans and Steve Lacy     | Paris Blues                   | 1987-11-30/1987-12-01 | Gioia version; Paris                                                                        | Buy: CD  |          |
 | Oliver Lake                  | Kinda' Up                     | 1999-08               | Gioia version; Paramus, New Jersey                                                          | Buy: CD  |          |
 | Paul Motian                  | Garden of Eden                | 2004-11               | Gioia version; New York                                                                     | Buy: LP  |          |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1959-05-12 · Charles Mingus, *Better Git It In Your Soul* (owned; disc 1, side A, track 2 (4:48); Gioia pick)
-2. 1963-01-20; 1963-09-20 · Charles Mingus, *Mingus Mingus Mingus Mingus Mingus* (owned)
-3. 1970 · John McLaughlin, *My Goals Beyond* (not owned yet)
-4. 1974-07-26/1974-07-27 · Ralph Towner and Gary Burton, *Matchbook* (not owned yet)
-5. 1976 · Jeff Beck, *Wired* (not owned yet)
-6. 1976 · Rahsaan Roland Kirk, *Return of the 5000 Lb. Man* (not owned yet)
-7. 1977-03-09 · Charles Mingus, *Three or Four Shades of Blues* (not owned yet)
-8. 1977-06-02/1977-06-03 · Charles Mingus, *In Argentina (The Buenos Aires Concerts)* (owned)
-9. 1979 (spring) · Joni Mitchell, *Mingus* (not owned yet)
-10. 1987-11-30/1987-12-01 · Gil Evans and Steve Lacy, *Paris Blues* (not owned yet)
-11. 1999-08 · Oliver Lake, *Kinda' Up* (not owned yet)
-12. 2004-11 · Paul Motian, *Garden of Eden* (not owned yet)
-

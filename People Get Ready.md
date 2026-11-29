@@ -26,22 +26,6 @@ first recording: The Impressions, recorded 1964 and released 1965 (ABC-Paramount
 | The Persuasions           | Album to be added |                | a cappella; album and date to be added; named by Wikipedia                   | Listen first: Find the album first |          |          |
 | Human Nature              | Telling Everybody | 1997           | pop vocal group; minor hit in Australia                                      | Skip: Pop reading; low fit         |          |          |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Entries with no date come last.
-
-1. 1964 · The Impressions, *People Get Ready* (not owned yet)
-2. 1967 · The Chambers Brothers, *The Time Has Come* (owned)
-3. 1968 · Aretha Franklin, *Lady Soul* (not owned yet)
-4. 1977 · Bob Marley and The Wailers, *Exodus* (owned)
-5. 1985 · Jeff Beck and Rod Stewart, *Flash* (not owned yet)
-6. 1997 · Human Nature, *Telling Everybody* (not owned yet)
-7. date to be added · The Staple Singers, *Album to be added* (not owned yet)
-8. date to be added · The Blind Boys of Alabama, *Album to be added* (not owned yet)
-9. date to be added · Al Green, *Album to be added* (not owned yet)
-10. date to be added · Eva Cassidy, *Album to be added* (not owned yet)
-11. date to be added · The Persuasions, *Album to be added* (not owned yet)
-
 ## Notes
 
 Research note: Wikipedia's article is the only source. It also names Bob Dylan (a 1967 Basement Tapes-era recording, a 1975 live version, and a 1989 soundtrack recording) and the Everly Brothers without releases I could verify, so they are not targets yet.

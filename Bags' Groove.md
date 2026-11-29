@@ -20,17 +20,3 @@ first recording: Milt Jackson, 1952-04-07
 | Hank Mobley             | Monday Night at Birdland                     | 1958-04-21     | with Lee Morgan; live at Birdland, New York                                                                              | Buy: LP                       |                                                                     |
 | The Modern Jazz Quartet | The Modern Jazz Quartet at Music Inn, Vol. 2 | 1958-09-03     | with Sonny Rollins; live at Music Inn, Lenox, Massachusetts                                                              | Defer                         | Also has A Night in Tunisia (also with Rollins)                     |
 | Ron Carter              | Dear Miles                                   | 2006-02        | New York                                                                                                                 | Defer                         | Also has My Funny Valentine; not available on streaming             |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1952-04-07 · Milt Jackson, *Wizard of the Vibes* (not owned yet)
-2. 1954-12-24 · Thelonious Monk, *The Smithsonian Collection of Classic Jazz* (owned; disc 4, track 9; Gioia pick)
-3. 1954-12-24 · Miles Davis, *Miles Davis and the Modern Jazz Giants* (not owned yet)
-4. 1958-04-21 · Hank Mobley, *Monday Night at Birdland* (not owned yet)
-5. 1958-09-03 · The Modern Jazz Quartet, *The Modern Jazz Quartet at Music Inn, Vol. 2* (not owned yet)
-6. 1960-04 · The Modern Jazz Quartet, *European Concert* (owned)
-7. 1967 · Kenny Dorham, *Blue Bossa in the Bronx (Live from the Blue Morocco)* (owned)
-8. 1974-11-25 · The Modern Jazz Quartet, *The Last Concert* (owned; Gioia pick)
-

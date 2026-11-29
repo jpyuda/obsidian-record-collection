@@ -20,17 +20,6 @@ first recording: Les McCann, 1966 (per Wikipedia, which says it "appears to have
 | Dee Dee Bridgewater            | Red Earth                 | 2007           | per your note, the album holds this song; verify the track and the date                         | Buy: CD  |
 | John Legend & The Roots        | Wake Up!                  | 2010           |                                                                                                 | Buy: CD  |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1969-02 · Roberta Flack, *First Take* (owned; A1)
-2. 1969-06-21 · Les McCann and Eddie Harris, *Swiss Movement* (owned; A1)
-3. 1975 · Brian Auger's Oblivion Express, *Live Oblivion* (not owned yet)
-4. 2007 · Dee Dee Bridgewater, *Red Earth* (not owned yet)
-5. date to be added · Ray Charles, *Album to be added* (not owned yet)
-6. date to be added · Ronnie Laws, *Album to be added* (not owned yet)
-
 ## Notes
 
 The song is a protest song. It criticizes the Vietnam War and President Lyndon B. Johnson, and it raises the treatment of dissent and abortion rights for unwed mothers. Wikipedia says more than 270 performers had recorded it by 2011. The McCann and Harris version sold over a million copies. The page is parked as a stub for a future soul and R&B group. It left the gospel group on 2026-11-04, because the song has no gospel lineage.

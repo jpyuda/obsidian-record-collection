@@ -23,19 +23,6 @@ first recording: Nina Simone, 1964, on *Broadway-Blues-Ballads* (Philips) (from 
 | Lana Del Rey  | Honeymoon                                | 2015           | closes the album; smoky and detached                                                                                                                  | Listen first: Pop-noir reading            | Buy: LP  |                                                                                                                                                   |
 | Brian Newman  | Showboat                                 |                | per your note, Lady Gaga appears on the track; date and label to be added                                                                             | Listen first: Jazz reading with Lady Gaga | Defer    |                                                                                                                                                   |
 
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Entries with no date come last.
-
-1. 1964 · Nina Simone, *Broadway-Blues-Ballads* (not owned yet)
-2. 1965 · The Animals, *Animal Tracks* (not owned yet)
-3. 1969 · Joe Cocker, *With a Little Help from My Friends* (not owned yet)
-4. 1976 · Santa Esmeralda and Leroy Gomez, *Don't Let Me Be Misunderstood* (owned; A1; the track runs 7:57 on your LP, and Stereogum describes about 10 minutes, so another cut may exist)
-5. 2007 · Common, *Finding Forever* (not owned yet)
-6. 2015 · Mary J. Blige, *Nina Revisited: A Tribute to Nina Simone* (not owned yet)
-7. 2015 · Lana Del Rey, *Honeymoon* (not owned yet)
-8. date to be added · Brian Newman, *Showboat* (not owned yet)
-
 ## Notes
 
 Research sources: Stereogum's list of 21 covers (the targets, the 1964 Simone date, and the three composers) and my memory (album titles marked "verify"). Wikipedia's page for this song could not be fetched. Stereogum ranks reviews by themed awards, not by quality, and its reviewer is often unkind to the covers, so the Proposed column reflects fit with your five-readings test more than the reviewer's taste.

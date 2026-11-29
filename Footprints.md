@@ -19,17 +19,3 @@ first recording: Wayne Shorter, 1966-02-24
 | David Liebman | Pendulum         | 1978-02-04/1978-02-05 | Gioia version; with Randy Brecker and Richie Beirach; live at the Village Vanguard, New York                               | Buy: CD  | 3xCD expanded Mosaic release |
 | Blay Ambolley | AfriKan JaaZZ    | 2001                  | Gioia version; mixes hard bop with West African highlife; Ghana, Los Angeles, and Brooklyn; album dates; track not dated   | Buy: CD  |                              |
 | Wayne Shorter | Footprints Live! | 2001-07-20            | Gioia version; with Danilo Pérez, John Patitucci, and Brian Blade; live at Festival de Jazz, Vitoria-Gasteiz, Spain; Verve | Buy: CD  |                              |
-
-## Listening order
-
-Versions in date order, with owned and not-owned recordings mixed. Struck-through targets are left out. Entries with no date come last.
-
-1. 1966-02-24 · Wayne Shorter, *Adam's Apple* (not owned yet)
-2. 1966-10-25 · Miles Davis, *Miles Smiles* (not owned yet)
-3. 1972-03-24 · Pat Martino, *The Visit* (not owned yet)
-4. 1978-02-04/1978-02-05 · David Liebman, *Pendulum* (not owned yet)
-5. 1985-08 · Ahmad Jamal, *Digital Works* (owned; Gioia pick)
-6. 2001 · Blay Ambolley, *AfriKan JaaZZ* (not owned yet)
-7. 2001-07-20 · Wayne Shorter, *Footprints Live!* (not owned yet)
-8. 2003 · Madlib, *Shades of Blue (Madlib Invades Blue Note)* (owned)
-
