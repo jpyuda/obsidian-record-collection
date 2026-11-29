@@ -76,6 +76,6 @@ Several rows still need an album: the Staple Singers, Blind Boys of Alabama, Al 
 
 You cut Ain't No Sunshine from the working list because its versions vary too little. Its page sits in the `Archive` folder, and the list of eight is now a list of seven.
 
-## Removed on 2026-11-29
+## Cut on 2026-11-29
 
-You deleted the page for I Put a Spell on You, so it is out of the working list, which now has six songs. The page remains in the git history.
+You cut I Put a Spell on You, so it is out of the working list, which now has six songs. Its page sits in the `Archive` folder.
