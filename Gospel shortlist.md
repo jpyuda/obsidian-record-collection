@@ -20,7 +20,7 @@ Ranked shortlist of 12 songs (10 at the first draft; *Go Tell It on the Mountain
 
 ## Cut by John
 
-- Removed from the vault by John (page deleted, 2026-11-29): *Just a Closer Walk with Thee*. The page remains in the git history.
+- Cut on 2026-11-29: *Just a Closer Walk with Thee*. Its page sits in the `Archive` folder.
 - Cut on 2026-11-17, because the versions vary too little: *A Change Is Gonna Come*. Their pages sit in the `Archive` folder with their holdings and notes.
 - Cut on 2026-11-17, after the review in `Songs that fit the model.md`: *Amazing Grace*, *How I Got Over*, *Nobody Knows the Trouble I've Seen*, and *Precious Lord, Take My Hand*. Their pages sit in the `Archive` folder with their holdings and notes.
 
