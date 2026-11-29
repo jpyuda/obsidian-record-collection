@@ -77,8 +77,9 @@ The spiritual is often considered the source for "Summertime." It now has its ow
 
 A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference, with one row for each recording you own. They are not targets, and the shopping list ignores them.
 
-Four on Six, by Wes Montgomery, uses the chord changes of Summertime, by your list. Montgomery made the first recording in 1960 on *The Incredible Jazz Guitar* (from memory, verify).
+Four on Six, by Wes Montgomery, uses the chord changes of Summertime, by your list. Montgomery made the first recording in 1960 on *The Incredible Jazz Guitar* (from memory, verify). You own that album as half of a Milestone twofer.
 
-| Composition | Artist                                      | Album                    | Format | Recording date                | Notes                                                                     |
-| ----------- | ------------------------------------------- | ------------------------ | ------ | ----------------------------- | ------------------------------------------------------------------------- |
-| Four on Six | Wes Montgomery (with the Wynton Kelly Trio) | Smokin' at the Half Note | LP     | 1965-06 (from memory, verify) | Verve (V6-8633; 2023 reissue); B2 (6:45); live at the Half Note, New York |
+| Composition | Artist                                      | Album                                                     | Format | Recording date                | Notes                                                                                                                                                  |
+| ----------- | ------------------------------------------- | --------------------------------------------------------- | ------ | ----------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Four on Six | Wes Montgomery                              | While We're Young (includes *The Incredible Jazz Guitar*) | 2xLP   | 1960-01 (from memory, verify) | Milestone (47003, US 1973); A4 (6:19); the first four sides of this twofer are *The Incredible Jazz Guitar*, where Montgomery first recorded the piece |
+| Four on Six | Wes Montgomery (with the Wynton Kelly Trio) | Smokin' at the Half Note                                  | LP     | 1965-06 (from memory, verify) | Verve (V6-8633; 2023 reissue); B2 (6:45); live at the Half Note, New York                                                                              |
