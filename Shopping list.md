@@ -1,6 +1,8 @@
-Shopping list generated 2026-11-20 from the Decision column on each song page. It lists every target marked Buy or Buy other, grouped by format, then genre, then artist. Targets marked Skip, Pass, or Undecided are left out. Genre is the group of the song page that the album serves. Christmas albums also appear a second time under a Christmas albums group, and the count of albums does not include that second listing. To change an entry, edit the Decision cell on the song page and ask me to regenerate this list.
+Shopping list generated 2026-11-29 from the Decision column on each song page. It lists every target marked Buy or Buy other, grouped by format, then genre, then artist. Targets marked Skip, Pass, or Undecided are left out. Targets marked Defer appear at the end in their own section. Genre is the group of the song page that the album serves. Christmas albums also appear a second time under a Christmas albums group, and the count of albums does not include that second listing. To change an entry, edit the Decision cell on the song page and ask me to regenerate this list.
 
-**109 albums:** 59 LP, 49 CD, 1 Digital.
+**103 albums:** 55 LP, 48 CD, 0 Digital.
+
+**29 deferred albums** are listed separately at the end and are not counted above.
 
 ## LP
 
@@ -17,37 +19,31 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 **Armstrong, Louis**
 - *Louis Armstrong Plays W.C. Handy* — for [[St. Louis Blues]]
 
+**Beck, Jeff**
+- *Wired* — for [[Goodbye Pork Pie Hat]]
+
 **Brown, Clifford**
 - *The Beginning and the End* — for [[A Night in Tunisia]]
-
-**Byas, Don**
-- *Savoy Jam Party* — for [[Cherokee]]
 
 **Cole, Nat King**
 - *After Midnight* — for [[Caravan]]
 
-**Coltrane, John**
-- *Coltrane's Sound* — for [[Body and Soul]]
-
 **Daniels, Eddie**
 - *A Flower for All Seasons* — for [[Blue Bossa]]
 
-**Davis, Eddie "Lockjaw"**
-- *Trane Whistle* — for [[Stolen Moments]]. Initial reaction: interesting big band arrangement, Nelson's debut as an arranger likely puts this one over the top.
-
 **Davis, Miles**
 - *'Round About Midnight* — for [['Round Midnight]]
+- *Bags' Groove* — for [[Bags' Groove]]; instead of *Miles Davis and the Modern Jazz Giants*, which stays a target. LP. 12" LP reissue of this Miles material with additional tracks.
 - *Miles Smiles* — for [[Footprints]]
+- *My Funny Valentine* — for [[My Funny Valentine]]
 
 **Ellington, Duke**
 - *Black, Brown and Beige* — for [[Come Sunday]]
-- *The Greatest Jazz Concert in the World (Pablo)* — for [[Blood Count]]
 
-**Getz, Stan**
-- *Pure Getz* — for [[Blood Count]]
+**Evans, Bill**
+- *The Ivory Hunters* — for [[Honeysuckle Rose]]
 
 **Gillespie, Dizzy**
-- *A Portrait of Duke Ellington* — for [[Come Sunday]]
 - *Dee Gee Days (Savoy)* — for [[Caravan]]
 
 **Gordon, Dexter**
@@ -65,21 +61,18 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 **Hill, Andrew**
 - *Live at Montreux* — for [[Come Sunday]]
 
-**Hubbard, Freddie**
-- *Here to Stay* — for [[Body and Soul]]. Exists both as a 70s twofer (with Hub Cap) and a later individual reissue. Both have the same title, either is acceptable.
-
 **Jackson, Mahalia**
 - *Bless This House* — for [[Summertime]]
 
 **Jackson, Milt**
-- *The Big Three* — for [[Blue Bossa]]
+- *All Star Bags* — for [[Bags' Groove]]; instead of *Wizard of the Vibes*, which stays a target. LP. 1970s Blue Note reissue LP; adds material from 3 additional 10" LPs.
 
 **Jamal, Ahmad**
 - *At the Top: Poinciana Revisited* — for [[Poinciana]]
 - *The Awakening* — for [[Stolen Moments]]. Fantastic version, one of my favorite artists. Easy acquisition target.
 
-**Jarrett, Keith**
-- *Jasmine* — for [[Body and Soul]]
+**Kirk, Rahsaan Roland**
+- *Return of the 5000 Lb. Man* — for [[Goodbye Pork Pie Hat]]
 
 **Mann, Herbie**
 - *Standing Ovation at Newport* — for [[Stolen Moments]]. Interesting version -- Corea's solo is excellent. Acquisition will depend on the quality of the rest of the album.
@@ -87,32 +80,32 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 **Martino, Pat**
 - *The Visit* — for [[Footprints]]
 
+**McLaughlin, John**
+- *My Goals Beyond* — for [[Goodbye Pork Pie Hat]]
+
+**Mingus, Charles**
+- *Three or Four Shades of Blues* — for [[Goodbye Pork Pie Hat]]
+
 **Mobley, Hank**
 - *Monday Night at Birdland* — for [[Bags' Groove]]
 
-**Modern Jazz Quartet, The**
-- *The Modern Jazz Quartet at Music Inn, Vol. 2* — for [[Bags' Groove]]. Also has A Night in Tunisia (also with Rollins).
-
-**Monk, Thelonious**
-- *Monk in Italy* — for [[Body and Soul]]
+**Motian, Paul**
+- *Garden of Eden* — for [[Goodbye Pork Pie Hat]]
 
 **Pepper, Art**
 - *Among Friends* — for [[Blue Bossa]]
 - *Friday Night at the Village Vanguard* — for [[Caravan]]. May opportunistically pick up Japanese box set "Live at the Village Vanguard" if I see it.
 - *Saturday Night at the Village Vanguard* — for [[Cherokee]]. See note about the Japanese box on other page.
 
-**Rowles, Jimmy**
-- *Plays Duke Ellington and Billy Strayhorn* — for [[Blood Count]]. Can't find this online anywhere, so the only way to listen is to acquire it on LP.
-
 **Shorter, Wayne**
 - *Adam's Apple* — for [[Footprints]]
 - *Jazz at the Opera House* — for [['Round Midnight]]. This is a Wayne Shorter/Herbie Hancock duet, but the album is "Conrad Silvert Presents Jazz at the Opera House".
 
-**Sinatra, Frank**
-- *Songs for Young Lovers* — for [[My Funny Valentine]]
-
 **Timmons, Bobby**
 - *This Here Is Bobby Timmons* — for [[Moanin']]
+
+**Towner, Ralph**
+- *Matchbook* — for [[Goodbye Pork Pie Hat]]
 
 **Tyner, McCoy**
 - *Song of the New World* — for [[Afro Blue]]
@@ -120,8 +113,8 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 **Various Artists**
 - *'Round Midnight (soundtrack)* — for [['Round Midnight]]
 
-**Vaughan, Sarah**
-- *Sarah Sings Soulfully* — for [['Round Midnight]]
+**Williams, Mary Lou**
+- *Solo Recital* — for [[Honeysuckle Rose]]
 
 ### Gospel
 
@@ -130,9 +123,6 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 
 **Mahalia Jackson**
 - *Silent Night: Songs for Christmas* — for [[Go Tell It on the Mountain]]
-
-**Marley, Bob, & The Wailers**
-- *The Best of the Wailers* — for [[Go Tell It on the Mountain]]
 
 **Odetta**
 - *Christmas Spirituals* — for [[Go Tell It on the Mountain]]
@@ -185,33 +175,38 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 
 ### Jazz
 
-**Alexander, Monty**
-- *Monty Meets Sly and Robbie* — for [[Moanin']]
-
 **Ambolley, Blay**
 - *AfriKan JaaZZ* — for [[Footprints]]
-
-**Bigard, Barney**
-- *The Duke's Men: Small Groups (Columbia)* — for [[Caravan]]. Compilation of recordings by small groups of Ellington sidemen.
 
 **Bridgewater, Dee Dee**
 - *Red Earth: A Malian Journey* — for [[Afro Blue]]. Combines jazz with Malian griot tradition; also contains Long Time Ago (Footprints with lyrics) and Compared to What.
 
+**Caine, Uri**
+- *Blue Wail* — for [[Honeysuckle Rose]]
+
+**Calloway, Cab**
+- *This Is Hep (Proper)* — for [[St. Louis Blues]], [[Sweet Georgia Brown]]
+
 **Carter, James**
 - *The Real Quietstorm* — for [['Round Midnight]]
 
-**Carter, Ron**
-- *Dear Miles* — for [[Bags' Groove]]. Also has My Funny Valentine; not available on streaming.
+**Coleman Hawkins**
+- *The Hawk in Europe (ASV/Living Era)* — for [[Honeysuckle Rose]]
+
+**Coleman Hawkins (with Benny Carter and Django Reinhardt)**
+- *The Hawk in Europe (ASV/Living Era)* — for [[Sweet Georgia Brown]]
 
 **Coltrane, John**
-- *Afro Blue Impressions* — for [[Afro Blue]], [[Naima]]. Contains additional version of Naima.
-
-**Davis, Miles**
-- *LP* — for [[Bags' Groove]]; instead of *Miles Davis and the Modern Jazz Giants*, which stays a target. Bags' Groove. 12" LP reissue of this Miles material with additional tracks.
-- *The Complete Concert 1964* — for [[My Funny Valentine]]; instead of *My Funny Valentine*, which stays a target. CD. Contains both My Funny Valentine and 'Four' & More.
+- *Afro Blue Impressions* — for [[Afro Blue]], [[Naima]]. CD contains additional version of Naima.
 
 **De Biasio, Melanie**
 - *Lilies* — for [[Afro Blue]]
+
+**Earl Hines**
+- *Piano Man! (ASV/Living Era)* — for [[St. Louis Blues]]
+
+**Evans, Gil**
+- *Paris Blues* — for [[Goodbye Pork Pie Hat]]
 
 **Farmer, Art**
 - *Live at Stanford Jazz Workshop* — for [[Blue Bossa]]
@@ -231,11 +226,14 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 **Iyer, Vijay**
 - *Break Stuff* — for [[Blood Count]]
 
-**Jackson, Milt**
-- *LP* — for [[Bags' Groove]]; instead of *Wizard of the Vibes*, which stays a target. All Star Bags. 1970s Blue Note reissue LP; adds material from 3 additional 10" LPs.
-
 **Jamal, Ahmad**
 - *Ballades* — for [[Poinciana]]
+
+**Jay McShann**
+- *A Studio Chronicle 1940-1948 (JSP as Charlier Parker)* — for [[Honeysuckle Rose]]
+
+**Lake, Oliver**
+- *Kinda' Up* — for [[Goodbye Pork Pie Hat]]
 
 **Liebman, David**
 - *Pendulum* — for [[Footprints]]. 3xCD expanded Mosaic release.
@@ -252,6 +250,9 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 **Medeski, Martin, and Wood**
 - *Notes from the Underground* — for [[Caravan]]
 
+**Mildred Bailey**
+- *The Rockin' Chair Lady (ASV/Living Era) _or_ Mrs. Swing (Proper)* — for [[Honeysuckle Rose]]
+
 **Moran, Jason**
 - *The Bandwagon* — for [[Body and Soul]]
 
@@ -260,28 +261,26 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 
 **Parker, Charlie**
 - *The Complete "Birth of the Bebop" (Stash)* — for [[Body and Soul]], [[Cherokee]], [[Honeysuckle Rose]], [[Sweet Georgia Brown]]
-- *Town Hall, New York City, June 22, 1945 (Uptown)* — for [[A Night in Tunisia]]
 
 **Powell, Bud**
-- *Tempus Fugue-It (Proper)* — for [[Cherokee]]
+- *Tempus Fugue-It (Proper)* — for [[Cherokee]], [[Sweet Georgia Brown]]
+
+**Red Norvo**
+- *Dance of the Octopus* — for [[Honeysuckle Rose]]
 
 **Reed, Eric**
 - *Mercy and Grace* — for [[Come Sunday]]
-
-**Reeves, Dianne**
-- *I Remember* — for [[Afro Blue]]
 
 **Rubalcaba, Gonzalo**
 - *Inner Voyage* — for [[Caravan]]
 
 **Shaw, Artie**
-- *Self Portrait* — for [[Summertime]]
+- *Self Portrait* — for [[My Funny Valentine]], [[Summertime]]
 
 **Shorter, Wayne**
 - *Footprints Live!* — for [[Footprints]]
 
 **Tatum, Art**
-- *California Melodies* — for [[Caravan]]
 - *God Is in the House* — for [[Body and Soul]], [[Sweet Georgia Brown]]
 
 **Tjader, Cal**
@@ -301,19 +300,19 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 
 ### Gospel
 
+**Lloyd, Charles**
+- *Lift Every Voice* — for [[Lift Every Voice and Sing]]
+
 **Mahalia Jackson**
 - *How I Got Over: The Apollo Records Sessions 1946-1954* — for [[Go Tell It on the Mountain]]
 
-**The Blind Boys of Alabama (feat. Tom Waits)**
-- *Go Tell It on the Mountain* — for [[Go Tell It on the Mountain]]
+**Weston, Kim**
+- *Wattstax* — for [[Lift Every Voice and Sing]]
 
 ### Soul
 
 **Bridgewater, Dee Dee**
 - *Red Earth* — for [[Compared to What]]
-
-**Coltrane, John**
-- *The John Coltrane Quartet Plays* — for [[Feeling Good]]. Not available on LP version.
 
 **Common**
 - *Finding Forever* — for [[Don't Let Me Be Misunderstood]]
@@ -321,23 +320,109 @@ Shopping list generated 2026-11-20 from the Decision column on each song page. I
 **Legend, John & The Roots**
 - *Wake Up!* — for [[Compared to What]]
 
+**Various artists**
+- *Nina Revisited: A Tribute to Nina Simone* — for [[Sinnerman]]
+
+## Digital
+
+## Deferred
+
+Albums marked Defer on the song pages, mostly by artists you already own a lot of. No format is chosen for them.
+
+### Jazz
+
+**Alexander, Monty**
+- *Monty Meets Sly and Robbie* — for [[Moanin']]
+
+**Bigard, Barney**
+- *The Duke's Men: Small Groups (Columbia)* — for [[Caravan]]. Compilation of recordings by small groups of Ellington sidemen.
+
+**Blakey, Art**
+- *Buhaina* — for [[Moanin']]
+
+**Byas, Don**
+- *Savoy Jam Party* — for [[Cherokee]]
+
+**Carter, Ron**
+- *Dear Miles* — for [[Bags' Groove]]. Also has My Funny Valentine; not available on streaming.
+
+**Coltrane, John**
+- *Coltrane's Sound* — for [[Body and Soul]]
+
+**Davis, Eddie "Lockjaw"**
+- *Trane Whistle* — for [[Stolen Moments]]. Initial reaction: interesting big band arrangement, Nelson's debut as an arranger likely puts this one over the top.
+
+**Davis, Miles**
+- *Jazz at the Plaza* — for [[My Funny Valentine]]
+
+**Ellington, Duke**
+- *The Greatest Jazz Concert in the World (Pablo)* — for [[Blood Count]]
+
+**Getz, Stan**
+- *Pure Getz* — for [[Blood Count]]
+
+**Gillespie, Dizzy**
+- *A Portrait of Duke Ellington* — for [[Come Sunday]]
+
+**Hubbard, Freddie**
+- *Here to Stay* — for [[Body and Soul]]. Exists both as a 70s twofer (with Hub Cap) and a later individual reissue. Both have the same title, either is acceptable.
+
+**Jackson, Milt**
+- *The Big Three* — for [[Blue Bossa]]
+
+**Jarrett, Keith**
+- *Jasmine* — for [[Body and Soul]]
+
+**Mitchell, Joni**
+- *Mingus* — for [[Goodbye Pork Pie Hat]]
+
+**Modern Jazz Quartet, The**
+- *The Modern Jazz Quartet at Music Inn, Vol. 2* — for [[Bags' Groove]]. Also has A Night in Tunisia (also with Rollins).
+
+**Monk, Thelonious**
+- *Monk in Italy* — for [[Body and Soul]]
+
+**Parker, Charlie**
+- *Town Hall, New York City, June 22, 1945 (Uptown)* — for [[A Night in Tunisia]]
+
+**Reeves, Dianne**
+- *I Remember* — for [[Afro Blue]]
+
+**Rowles, Jimmy**
+- *Plays Duke Ellington and Billy Strayhorn* — for [[Blood Count]]. Can't find this online anywhere, so the only way to listen is to acquire it on LP.
+
+**Sinatra, Frank**
+- *Songs for Young Lovers* — for [[My Funny Valentine]]
+
+**Tatum, Art**
+- *California Melodies* — for [[Caravan]]
+
+**Vaughan, Sarah**
+- *Sarah Sings Soulfully* — for [['Round Midnight]]
+
+### Gospel
+
+**Marley, Bob, & The Wailers**
+- *The Best of the Wailers* — for [[Go Tell It on the Mountain]]
+
+**The Blind Boys of Alabama (feat. Tom Waits)**
+- *Go Tell It on the Mountain* — for [[Go Tell It on the Mountain]]
+
+### Soul
+
+**Coltrane, John**
+- *The John Coltrane Quartet Plays* — for [[Feeling Good]]. Not available on LP version.
+
 **Muse**
-- *Feeling Good* — for [[Feeling Good]]; instead of *Origin of Symmetry*, which stays a target. CD single.
+- *Origin of Symmetry* — for [[Feeling Good]]
 
 **Newman, Brian**
 - *Showboat* — for [[Don't Let Me Be Misunderstood]]
 
 **Various artists**
-- *Nina Revisited: A Tribute to Nina Simone* — for [[Don't Let Me Be Misunderstood]], [[Feeling Good]], [[I Put a Spell on You]], [[Sinnerman]]. Various artists record, also has Sinnerman (gregory porter), I Put a Spell On You (alice smith), and feeling good (lauryn hill) among other songs.
+- *Nina Revisited: A Tribute to Nina Simone* — for [[Don't Let Me Be Misunderstood]], [[Feeling Good]]. Various artists record, also has Sinnerman (gregory porter), I Put a Spell On You (alice smith), and feeling good (lauryn hill) among other songs.
 
 ### Christmas albums
 
 **The Blind Boys of Alabama (feat. Tom Waits)**
 - *Go Tell It on the Mountain* — for [[Go Tell It on the Mountain]]
-
-## Digital
-
-### Jazz
-
-**Berry, Chu**
-- *1937-1941 (Classics)* — for [[Body and Soul]]. On Qobuz as "Complete Jazz Series 1937-1941".

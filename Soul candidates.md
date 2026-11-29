@@ -21,7 +21,6 @@ Each holding below was checked against a Discogs tracklist in your collection. R
 | 9 | Respect | Otis Redding, 1965 | Original and a famous reinterpretation both exist, and you own both. | Otis Redding, *Live in Europe* (LP, A1); you plan to buy Redding's studio version and do not plan to seek other versions; Aretha Franklin, *I Never Loved a Man the Way I Love You* (LP, A1, studio, 2:26); Aretha Franklin, *Live at Fillmore West* (LP, A1, 3:56) | 3 |
 | 10 | Night Time Is the Right Time | Roosevelt Sykes, 1937; Ray Charles, 1959 | Blues-to-soul song with versions in both traditions. | Ray Charles, *Ray Charles at Newport* (LP, A1, listed as "The Right Time", 4:06); Clifton Chenier box (K3, live); John Lee Hooker (per your note) on *The Original American Folk Blues Festival (Live in Paris 1962 • Bremen 1963)* (2xLP, B4, 3:33) | 3 |
 | 11 | In the Midnight Hour | Wilson Pickett, 1965 | Stax-era standard with many rock and soul versions. | The Chambers Brothers, *The Time Has Come* (LP, A5) | 1 |
-| 12 | I Put a Spell on You | Screamin' Jay Hawkins, 1956 | Large cover tradition in blues, soul, and rock: Nina Simone, Creedence Clearwater Revival, Alan Price, Joe Cocker. | None (not on *Pastel Blues*) | 0 |
 | 13 | Don't Let Me Be Misunderstood | Written for Nina Simone, 1964 | The Animals, Santa Esmeralda, and Elvis Costello made it a standard across styles. | Santa Esmeralda and Leroy Gomez, *Don't Let Me Be Misunderstood* (LP, Casablanca 1977, A1, 7:57) | 1 |
 | 14 | Feeling Good | Anthony Newley and Leslie Bricusse, 1964 | Nina Simone and John Coltrane both recorded it in 1965. It is a show tune, so it may belong with the jazz pages. | None | 0 |
 | 15 | Yes We Can Can | Allen Toussaint, written 1970; first recorded by Lee Dorsey, 1970 (*Yes We Can*, Polydor) | The Pointer Sisters' 1973 version was the hit. Wikipedia lists no other recordings, so the version tradition looks thin. Funk and New Orleans R&B. | Allen Toussaint, on *Our New Orleans 2005, A Benefit Album* (LP, 2021 reissue; per your note, track position not yet checked). You do not think it is on *From a Whisper to a Scream*. You plan to buy Toussaint's live album *Songbook* on vinyl. | 1 |
@@ -76,3 +75,7 @@ Several rows still need an album: the Staple Singers, Blind Boys of Alabama, Al 
 ## Cut on 2026-11-17
 
 You cut Ain't No Sunshine from the working list because its versions vary too little. Its page sits in the `Archive` folder, and the list of eight is now a list of seven.
+
+## Removed on 2026-11-29
+
+You deleted the page for I Put a Spell on You, so it is out of the working list, which now has six songs. The page remains in the git history.

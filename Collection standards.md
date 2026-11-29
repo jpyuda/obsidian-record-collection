@@ -56,16 +56,14 @@ A catch-all group: spirituals, hymns, gospel, and freedom songs ([[Gospel shortl
 2. [[Lift Every Voice and Sing]] — Johnson brothers, 1900 · Freedom song
 3. [[Wade in the Water]] — Spiritual · Jazz and soul versions
 4. [[Swing Low, Sweet Chariot]] — Spiritual
-5. [[Just a Closer Walk with Thee]] — Hymn · New Orleans funeral tradition
-6. [[Go Tell It on the Mountain]] — Spiritual · Baldwin's title; gospel, soul, and jazz versions
-7. [[Sinnerman]] — Spiritual · Nina Simone's 1965 recording; reggae and sampled versions
+5. [[Go Tell It on the Mountain]] — Spiritual · Baldwin's title; gospel, soul, and jazz versions
+6. [[Sinnerman]] — Spiritual · Nina Simone's 1965 recording; reggae and sampled versions
 
-## Soul and R&B (working list of seven)
+## Soul and R&B (working list of six)
 Each page has a `genre: soul` field. You will likely cut this list further after reviewing the target lists.
 1. [[Compared to What]] — Gene McDaniels · 2 holdings; McCann and Harris, Flack
 2. [[Night Time Is the Right Time]] — Roosevelt Sykes · 3 holdings; Charles, Chenier, Hooker
 3. [[People Get Ready]] — Curtis Mayfield · 2 holdings; Marley, Chambers Brothers
 4. [[Don't Let Me Be Misunderstood]] — Bennie Benjamin, Gloria Caldwell, and Sol Marcus · 1 holding; Santa Esmeralda and Leroy Gomez
-5. [[I Put a Spell on You]] — Screamin' Jay Hawkins · no holdings
-6. [[Feeling Good]] — Anthony Newley and Leslie Bricusse · 1 holding; Porter
-7. [[Stand By Me]] — Ben E. King · no holdings
+5. [[Feeling Good]] — Anthony Newley and Leslie Bricusse · 1 holding; Porter
+6. [[Stand By Me]] — Ben E. King · no holdings
