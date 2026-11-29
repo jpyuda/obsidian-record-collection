@@ -22,8 +22,8 @@ first recording: Dorothy Maynor with an unaccompanied male choir, 1941-11-14 (pe
 | Brook Benton                                | If You Believe                                        | 1961-09        | date per SecondHandSongs; album to be added                                                    | Buy: LP  |          |
 | Mahalia Jackson                             | Silent Night: Songs for Christmas                     | 1962-11-24     | orchestra and chorus conducted by Johnny Williams; date per SecondHandSongs; album to be added | Buy: LP  |          |
 | The Staple Singers                          | The 25th Day of December                              | 1962-11        | date per SecondHandSongs; album to be added                                                    | Buy: LP  |          |
-| Bob Marley & The Wailers                    | The Best of the Wailers                               | 1970           | Peter Tosh sings lead; recorded 1970 and released 1971 per Wikipedia                           | Buy: LP  |          |
-| The Blind Boys of Alabama (feat. Tom Waits) | Go Tell It on the Mountain                            |                |                                                                                                | Buy: CD  |          |
+| Bob Marley & The Wailers                    | The Best of the Wailers                               | 1970           | Peter Tosh sings lead; recorded 1970 and released 1971 per Wikipedia                           | Defer    |          |
+| The Blind Boys of Alabama (feat. Tom Waits) | Go Tell It on the Mountain                            |                |                                                                                                | Defer    |          |
 
 ## Listening order
 

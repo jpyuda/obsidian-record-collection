@@ -19,7 +19,7 @@ first recording: Charles Mingus, 1959-05-12
 | Jeff Beck                    | Wired                         | 1976                  | Gioia version; London; Gioia credits this version with exposing the tune to a rock audience | Buy: LP  |          |
 | Rahsaan Roland Kirk          | Return of the 5000 Lb. Man    | 1976                  | Gioia version; New York                                                                     | Buy: LP  |          |
 | Charles Mingus               | Three or Four Shades of Blues | 1977-03-09            | Gioia version; New York                                                                     | Buy: LP  |          |
-| Joni Mitchell                | Mingus                        | 1979 (spring)         | Gioia version; Mitchell's own lyrics; Hollywood                                             | Buy: LP  |          |
+| Joni Mitchell                | Mingus                        | 1979 (spring)         | Gioia version; Mitchell's own lyrics; Hollywood                                             | Defer    |          |
 | Gil Evans and Steve Lacy     | Paris Blues                   | 1987-11-30/1987-12-01 | Gioia version; Paris                                                                        | Buy: CD  |          |
 | Oliver Lake                  | Kinda' Up                     | 1999-08               | Gioia version; Paramus, New Jersey                                                          | Buy: CD  |          |
 | Paul Motian                  | Garden of Eden                | 2004-11               | Gioia version; New York                                                                     | Buy: LP  |          |

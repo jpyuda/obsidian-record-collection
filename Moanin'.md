@@ -17,12 +17,12 @@ first recording: Art Blakey and the Jazz Messengers, 1958-10-30
 | Ray Charles                      | Genius + Soul = Jazz                                                         | LP     | 1960-12-26     | arranged by Quincy Jones; Van Gelder Studio, Englewood Cliffs, New Jersey; Impulse!; purchased 2026-11-15; pressing to be identified | Keep: Classic album; Quincy Jones arrangements |          |          |
 ## Targeted acquisitions
 
-| Artist                           | Album                      | Recording date        | Notes                                                                                     | Proposed                                            | Decision | My notes |
-| -------------------------------- | -------------------------- | --------------------- | ----------------------------------------------------------------------------------------- | --------------------------------------------------- | -------- | -------- |
-| Bobby Timmons                    | This Here Is Bobby Timmons | 1960-01               | trio with Sam Jones and Jimmy Cobb; Riverside; exact day to be added                      | Keep: Riverside trio album; Moanin'                 | Buy: LP  |          |
-| Richard "Groove" Holmes          | On Basie's Bandstand       | 1966                  | live; released 2003 (Prestige); recording year per Wikipedia; exact date to be added      | Listen first: Live organ trio; Moanin'              | Buy: CD  |          |
-| Art Blakey & The Jazz Messengers | Buhaina                    | 1973-03-26/1973-03-29 | Jon Hendricks sings the vocalese version; Fantasy Studios, Berkeley, California; Prestige | Listen first: Vocalese Moanin' with Jon Hendricks   |          |          |
-| Monty Alexander                  | Monty Meets Sly and Robbie |                       | released 2000 (Telarc); recording date to be added                                        | Skip: Reggae-flavored Moanin'; low priority         | Buy: CD  |          |
+| Artist                           | Album                      | Recording date        | Notes                                                                                     | Proposed                                          | Decision | My notes |
+| -------------------------------- | -------------------------- | --------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------- | -------- | -------- |
+| Bobby Timmons                    | This Here Is Bobby Timmons | 1960-01               | trio with Sam Jones and Jimmy Cobb; Riverside; exact day to be added                      | Keep: Riverside trio album; Moanin'               | Buy: LP  |          |
+| Richard "Groove" Holmes          | On Basie's Bandstand       | 1966                  | live; released 2003 (Prestige); recording year per Wikipedia; exact date to be added      | Listen first: Live organ trio; Moanin'            | Buy: CD  |          |
+| Art Blakey & The Jazz Messengers | Buhaina                    | 1973-03-26/1973-03-29 | Jon Hendricks sings the vocalese version; Fantasy Studios, Berkeley, California; Prestige | Listen first: Vocalese Moanin' with Jon Hendricks | Defer    |          |
+| Monty Alexander                  | Monty Meets Sly and Robbie |                       | released 2000 (Telarc); recording date to be added                                        | Skip: Reggae-flavored Moanin'; low priority       | Defer    |          |
 
 ## Listening order
 

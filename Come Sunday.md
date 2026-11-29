@@ -22,7 +22,7 @@ first recording: Duke Ellington and His Orchestra, 1943 (live at Carnegie Hall)
 | Artist          | Album                        | Recording date | Notes                                                     | Decision |
 | --------------- | ---------------------------- | -------------- | --------------------------------------------------------- | -------- |
 | Duke Ellington  | Black, Brown and Beige       | 1958-02        | with Mahalia Jackson; Los Angeles                         | Buy: LP  |
-| Dizzy Gillespie | A Portrait of Duke Ellington | 1960-04-27/28  | New York                                                  | Buy: LP  |
+| Dizzy Gillespie | A Portrait of Duke Ellington | 1960-04-27/28  | New York                                                  | Defer    |
 | Andrew Hill     | Live at Montreux             | 1975-07-20     | live at the Montreux Jazz Festival, Montreux, Switzerland | Buy: LP  |
 | Randy Weston    | Ancient Future               | 2001-06        | New York                                                  | Buy: CD  |
 | Eric Reed       | Mercy and Grace              | 2001-10-29     | New York                                                  | Buy: CD  |

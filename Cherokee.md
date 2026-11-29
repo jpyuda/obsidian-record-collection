@@ -22,13 +22,13 @@ first recording:
 | Donald Harrison, Guardians of the Flame, the Mardi Gras Indians, and Dr. John | Indian Blues                               | LP     | 1991-05-22                                   | side C, track 1 (5:56); Candid (2024)                                                                                                | N      | Listen first: Not a Gioia pick; judge it against the other versions on this page                                                                                     |          |          |
 ## Targeted acquisitions
 
-| Artist                                 | Album                                  | Recording date        | Notes                                                         | Decision | My notes                                      |
-| -------------------------------------- | -------------------------------------- | --------------------- | ------------------------------------------------------------- | -------- | --------------------------------------------- |
-| Charlie Parker                         | The Complete "Birth of the Bebop"      | circa 1942-09         | Gioia version; Kansas City, Missouri; probably September 1942 | Buy: CD  |                                               |
-| Don Byas                               | Savoy Jam Party                        | 1945-05-17            | Gioia version; New York                                       | Buy: LP  |                                               |
-| Bud Powell                             | Tempus Fugue-It (Proper)               | 1949-01/1949-02       | Gioia version; New York                                       | Buy: CD  |                                               |
-| Johnny Griffin                         | Way Out!                               | 1958-02-26/1958-02-27 | Gioia version; New York                                       | Buy: LP  |                                               |
-| Art Pepper                             | Saturday Night at the Village Vanguard | 1977-07-30            | Gioia version; live at the Village Vanguard, New York         | Buy: LP  | see note about the Japanese box on other page |
+| Artist         | Album                                  | Recording date        | Notes                                                         | Decision | My notes                                      |
+| -------------- | -------------------------------------- | --------------------- | ------------------------------------------------------------- | -------- | --------------------------------------------- |
+| Charlie Parker | The Complete "Birth of the Bebop"      | circa 1942-09         | Gioia version; Kansas City, Missouri; probably September 1942 | Buy: CD  |                                               |
+| Don Byas       | Savoy Jam Party                        | 1945-05-17            | Gioia version; New York                                       | Defer    |                                               |
+| Bud Powell     | Tempus Fugue-It (Proper)               | 1949-01/1949-02       | Gioia version; New York                                       | Buy: CD  |                                               |
+| Johnny Griffin | Way Out!                               | 1958-02-26/1958-02-27 | Gioia version; New York                                       | Buy: LP  |                                               |
+| Art Pepper     | Saturday Night at the Village Vanguard | 1977-07-30            | Gioia version; live at the Village Vanguard, New York         | Buy: LP  | see note about the Japanese box on other page |
 
 ## Listening order
 
