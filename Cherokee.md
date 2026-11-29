@@ -55,8 +55,11 @@ Versions in date order, with owned and not-owned recordings mixed. Struck-throug
 
 ## Contrafacts
 
-A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference. They are not targets, and the shopping list ignores them.
+A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference, with one row for each recording you own. They are not targets, and the shopping list ignores them.
 
-| Composition | Composer       | Built on                      | First recording            | Owned versions                                                                                                                                                                                                            | Notes                                                                                                                                                                                    |
-| ----------- | -------------- | ----------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Ko-Ko       | Charlie Parker | The chord changes of Cherokee | Charlie Parker, 1945-11-26 | Charlie Parker, *The Smithsonian Collection of Classic Jazz* (5xCD, disc 3, track 12, 2:51, titled Koko); Charles Mingus, *In Argentina* (LP, side B track 3 and side E track 2, titled Koko / Cherokee, short fragments) | Both owned recordings are already in Current holdings above, because they serve other tracked songs. The Collection standards list calls Parker's Ko-Ko the manifesto for this standard. |
+Ko-Ko, by Charlie Parker, uses the chord changes of Cherokee. Parker made the first recording on 1945-11-26. The Collection standards list calls Parker's Ko-Ko the manifesto for this standard. Both recordings below also appear in Current holdings, because they serve other tracked songs.
+
+| Composition | Artist         | Album                                      | Format | Recording date        | Notes                                                                                                   |
+| ----------- | -------------- | ------------------------------------------ | ------ | --------------------- | ------------------------------------------------------------------------------------------------------- |
+| Ko-Ko       | Charlie Parker | The Smithsonian Collection of Classic Jazz | 5xCD   | 1945-11-26            | disc 3, track 12 (2:51); titled Koko                                                                    |
+| Ko-Ko       | Charles Mingus | In Argentina (The Buenos Aires Concerts)   | LP     | 1977-06-02/1977-06-03 | side B, track 3 and side E, track 2; titled Koko / Cherokee; short fragments (1:16 and 1:34); Resonance |
