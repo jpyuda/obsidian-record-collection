@@ -72,3 +72,10 @@ Versions in date order, with owned and not-owned recordings mixed. Struck-throug
 26. 1993-03-06; 1994-03-19; 1995-04-07 · Warner Williams / Jay Summerour, *Blues Highway: Live* (owned)
 27. 1997-12-01/02 · Uri Caine, *Blue Wail* (not owned yet)
 
+## Contrafacts
+
+A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference. They are not targets, and the shopping list ignores them.
+
+| Composition             | Composer       | Built on                              | First recording                         | Owned versions                                                                                                 | Notes                                                                                                                                                                                                                                                                                                  |
+| ----------------------- | -------------- | ------------------------------------- | --------------------------------------- | -------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Scrapple from the Apple | Charlie Parker | The chord changes of Honeysuckle Rose | Charlie Parker, 1947 (date to be added) | Charlie Parker, *The Very Best of Bird* (LP, D5, 2:36); Dexter Gordon, *Our Man in Paris* (LP, A1, 1963-05-23) | Your reading: from the 1940s into the 1950s, recordings of Honeysuckle Rose became fewer while recordings of Scrapple became more numerous, and most later Scrapple players had played Honeysuckle Rose before the war. Scrapple has its own entry in Gioia's book. You are considering a page for it. |

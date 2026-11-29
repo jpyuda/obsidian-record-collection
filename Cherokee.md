@@ -53,3 +53,10 @@ Versions in date order, with owned and not-owned recordings mixed. Struck-throug
 17. 1986-05-29/1986-05-30; 1986-09-24/1986-09-25 · Wynton Marsalis, *Marsalis Standard Time, Vol. 1* (owned; tracks 3 and 12 (2:21 and 2:27); Gioia pick)
 18. 1991-05-22 · Donald Harrison, Guardians of the Flame, the Mardi Gras Indians, and Dr. John, *Indian Blues* (owned)
 
+## Contrafacts
+
+A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference. They are not targets, and the shopping list ignores them.
+
+| Composition | Composer       | Built on                      | First recording            | Owned versions                                                                                                                                                                                                            | Notes                                                                                                                                                                                    |
+| ----------- | -------------- | ----------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Ko-Ko       | Charlie Parker | The chord changes of Cherokee | Charlie Parker, 1945-11-26 | Charlie Parker, *The Smithsonian Collection of Classic Jazz* (5xCD, disc 3, track 12, 2:51, titled Koko); Charles Mingus, *In Argentina* (LP, side B track 3 and side E track 2, titled Koko / Cherokee, short fragments) | Both owned recordings are already in Current holdings above, because they serve other tracked songs. The Collection standards list calls Parker's Ko-Ko the manifesto for this standard. |
