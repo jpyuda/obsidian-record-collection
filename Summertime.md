@@ -72,3 +72,13 @@ Versions in date order, with owned and not-owned recordings mixed. Struck-throug
 ## Sometimes I Feel Like a Motherless Child
 
 The spiritual is often considered the source for "Summertime." It now has its own page: [[Sometimes I Feel Like a Motherless Child]].
+
+## Contrafacts
+
+A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference, with one row for each recording you own. They are not targets, and the shopping list ignores them.
+
+Four on Six, by Wes Montgomery, uses the chord changes of Summertime, by your list. Montgomery made the first recording in 1960 on *The Incredible Jazz Guitar* (from memory, verify).
+
+| Composition | Artist                                      | Album                    | Format | Recording date                | Notes                                                                     |
+| ----------- | ------------------------------------------- | ------------------------ | ------ | ----------------------------- | ------------------------------------------------------------------------- |
+| Four on Six | Wes Montgomery (with the Wynton Kelly Trio) | Smokin' at the Half Note | LP     | 1965-06 (from memory, verify) | Verve (V6-8633; 2023 reissue); B2 (6:45); live at the Half Note, New York |

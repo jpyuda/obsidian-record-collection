@@ -56,3 +56,12 @@ Versions in date order, with owned and not-owned recordings mixed. Struck-throug
 18. 1990-03-16 · Oscar Peterson, *Live at the Blue Note* (not owned yet)
 19. 2003-08-23/2003-08-24 · Denny Zeitlin, *Slickrock* (not owned yet)
 
+## Contrafacts
+
+A contrafact is a new melody written over the chord changes of an existing song. Contrafacts are noted here for reference, with one row for each recording you own. They are not targets, and the shopping list ignores them.
+
+Sweet Clifford, by Clifford Brown, uses the chord changes of Sweet Georgia Brown, by your list.
+
+| Composition    | Artist         | Album              | Format | Recording date   | Notes                                   |
+| -------------- | -------------- | ------------------ | ------ | ---------------- | --------------------------------------- |
+| Sweet Clifford | Clifford Brown | The Quintet Vol. 1 | 2xLP   | date to be added | Mercury (EMS-2-403, US 1976); B1 (6:40) |
