@@ -1,6 +1,6 @@
 ---
 genre: soul
-composer: Credited variously: Roosevelt Sykes and Leroy Carr (1937); N. Brown, Ozzie Cadena, and Herman Lubinsky (1957 and later)
+composer: Credited variously - Roosevelt Sykes and Leroy Carr (1937); N. Brown, Ozzie Cadena, and Herman Lubinsky (1957 and later)
 published: 1937
 first recording: Roosevelt Sykes ("the Honey Dripper"), 1937 (Decca 7324)
 ---
